@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    justify-items: center;
+    margin-top: 30px;
+}
+
+.metro-person-info{
+    margin-top: 25px;
+    font-size: 25px;
+    background-color: aquamarine;
+    padding: 30px;
+}
+
+input{
+    padding: 5px 10px;
+    outline: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+button{
+    padding: 7px 22px;
+    border-radius: 7px;
+    background-color: chocolate;
+    font-size: 15px;
+    text-align: center;
+    margin-left: 80px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+.discountDetails{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-around;
+}
+
+span{
+    font-size: 18px;
+    background-color: rgb(16, 95, 95);
+    padding: 5px 12px;
+    border-radius: 5px;
+} 

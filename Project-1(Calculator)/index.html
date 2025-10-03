@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <input type="text" name="" id="" class="inputBox" readonly>
+        <div class="buttonBox">
+            <div class="button SP_char" onclick="
+                currentValue='';
+                document.querySelector('.inputBox').value=currentValue;    
+            ">C</div>
+
+            <div class="button" onclick="
+                currentValue=currentValue+1;
+                document.querySelector('.inputBox').value=currentValue;
+            ">1</div>
+
+            <div class="button" onclick="
+                currentValue=currentValue+2;
+                document.querySelector('.inputBox').value=currentValue;
+            ">2</div>
+            <div class="button OP_char" onclick="
+                currentValue=currentValue+'+';
+                document.querySelector('.inputBox').value=currentValue;
+            ">+</div>
+            <div class="button" onclick="
+                currentValue=currentValue+3;
+                document.querySelector('.inputBox').value=currentValue;
+            ">3</div>
+            <div class="button" onclick="
+                currentValue=currentValue+4;
+                document.querySelector('.inputBox').value=currentValue;
+            ">4</div>
+            <div class="button OP_char" onclick="
+                currentValue=currentValue+'-';
+                document.querySelector('.inputBox').value=currentValue;
+            ">-</div>
+            <div class="button" onclick="
+                currentValue=currentValue+5;
+                document.querySelector('.inputBox').value=currentValue;
+            ">5</div>
+            <div class="button" onclick="
+                currentValue=currentValue+6;
+                document.querySelector('.inputBox').value=currentValue; 
+            ">6</div>
+            <div class="button OP_char" onclick="
+                currentValue=currentValue+'*';
+                document.querySelector('.inputBox').value=currentValue;
+            ">*</div>
+            <div class="button" onclick="
+                currentValue=currentValue+7;
+                document.querySelector('.inputBox').value=currentValue;
+            ">7</div>
+            <div class="button" onclick="
+                currentValue=currentValue+8;
+                document.querySelector('.inputBox').value=currentValue;
+            ">8</div>
+            <div class="button OP_char" onclick="
+                currentValue=currentValue+'/';
+                document.querySelector('.inputBox').value=currentValue;
+            ">/</div>
+            <div class="button SP_char" onclick="
+                document.querySelector('.inputBox').value=eval(currentValue);
+            ">=</div>
+            <div class="button" onclick="
+                currentValue=currentValue+9;
+                document.querySelector('.inputBox').value=currentValue;
+            ">9</div>
+            <div class="button SP_char" onclick="
+                currentValue=currentValue+0;
+                document.querySelector('.inputBox').value=currentValue;
+            ">0</div>
+            <div class="button SP_char" onclick="
+                currentValue=currentValue+'.';
+                document.querySelector('.inputBox').value=currentValue;
+            ">.</div>
+
+        </div>
+
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>

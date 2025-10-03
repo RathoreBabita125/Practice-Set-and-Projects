@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Bat Ball Stump Game</h1>
+        <div class="game-pickOne">
+
+            <div>
+                <div class="box">        
+                    <img src="./Assets/BatMan.png" alt="">               
+                    <button type="submit" onclick="
+                        let result=showGameResult('Bat');
+                        let choiceOfComputer = ChoiceGenerator();
+                        showScore('Bat', choiceOfComputer, result);
+                    ">Bat</button>
+                </div>
+    
+                <div class="box">
+                    <img src="./Assets/Ball.png" alt="">
+                    <button type="submit" onclick="
+                        result=showGameResult('Ball');
+                        choiceOfComputer = ChoiceGenerator();
+                        showScore('Ball', choiceOfComputer, result);
+                    ">Ball</button>
+                </div>
+    
+                <div class="box">
+                    <img src="./Assets/Stump.png" alt="">
+                    <button type="submit" onclick="
+                        result=showGameResult('Stump');
+                        choiceOfComputer = ChoiceGenerator();
+                        showScore('Stump', choiceOfComputer, result);
+                    ">Stump</button>
+                </div>
+            </div>
+
+            <div id="showResult">
+                <h2 id="text"></h1><br>
+                <p id="user_Comp_Move"></p><br>
+                <span id="reset" onclick="resetGame()"></span>
+            </div>
+
+
+        </div>
+    </div>
+    
+
+    <script src="app.js"></script>
+</body>
+</html>
